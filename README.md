@@ -21,21 +21,24 @@
 ## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="30" /> Sobre Mim
 
 ```typescript
-```typescript
 class EliasAraujo extends Developer {
+
   readonly name = "Elias Araújo dos Santos";
   readonly role = "Salesforce Developer | Apex & LWC";
   readonly location = "Barrocas, Bahia, BR 🇧🇷";
   private skills = {
+
     salesforce: ["Lightning Web Components", "Apex", "Visualforce", "SOQL"],
     frontend: ["JavaScript", "HTML5", "CSS3", "Web Components"],
     tools: ["Git", "GitHub", "VS Code", "Salesforce CLI"],
     methodologies: ["Agile", "Clean Code", "DRY", "SOLID"],
     administration: ["Page Layouts", "Validation Rules", "Custom Objects & Fields", "Permission Sets", "Reports", "Flows"]
   };
+
   public getPassion(): string {
     return "Criar experiências digitais incríveis que resolvem problemas reais! 💡";
   }
+
   public getDNA(): string[] {
     return [
       "🎯 Resultados mensuráveis",
